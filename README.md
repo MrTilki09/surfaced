@@ -60,6 +60,14 @@ Surfaced does that legwork for you:
 - **Push notifications and emails** in your language (English or Turkish).
 - Android is on its way to Google Play.
 
+### Agent skills: [`skills/`](skills/)
+
+Two free skills that give an AI agent (Claude Code, or any agent that reads `SKILL.md`) a live, ranked
+view of tech and AI news:
+[`surfaced-tech-pool`](skills/surfaced-tech-pool/) reads the Surfaced pool, and
+[`tech-trend-radar`](skills/tech-trend-radar/) works on its own from public feeds, Google News and
+Hacker News. Copy one into `~/.claude/skills/` and ask "what's trending in AI today?".
+
 ## How it works
 
 ```
@@ -168,6 +176,7 @@ The website is built to be found and cited:
 - [x] iPhone app with follows, comments, reactions and push notifications
 - [x] Sign in with Google and Apple
 - [x] English and Turkish
+- [x] Agent skills for Claude Code and other agents
 - [ ] Android app on Google Play
 - [ ] More sources (Reddit, YouTube trending)
 
